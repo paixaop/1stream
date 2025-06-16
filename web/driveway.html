@@ -1,0 +1,29 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Driveway</title>
+</head>
+<body>
+
+  <iframe frameborder="0" width="640" height="480" scrolling="no"
+    src="https://cam.home/api?request=FRC_LiveView&id=Driveway&width=640&height=480&view_mode=3&hostName=cam.home&username=video&password=1234">
+        <p>iframes are not supported by your browser.</p> </iframe>
+        <iframe frameborder="0" width="640" height="480" scrolling="no" src="https://cam.home/api?request=FRC_LiveView&id=GarageFront&view_mode=3&hostName=cam.home&username=video&password=1234">
+        <p>iframes are not supported by your browser.</p> </iframe>
+        <br/>
+            <iframe frameborder="0" width="640" height="480" scrolling="no"
+    src="https://cam.home/api?request=FRC_LiveView&id=Driveway&width=640&height=480&view_mode=3&hostName=cam.home&username=video&password=1234">
+        <p>iframes are not supported by your browser.</p> </iframe>
+        <iframe frameborder="0" width="640" height="480" scrolling="no" src="https://cam.home/api?request=FRC_LiveView&id=GarageFront&view_mode=3&hostName=cam.home&username=video&password=1234">
+        <p>iframes are not supported by your browser.</p> </iframe>
+
+
+<script>
+setInterval(function() {
+var req = new XMLHttpRequest();
+req.open('GET', "https://cam.home/api?request=FRC_LiveView&id=Driveway&username=video&password=1234&heartbeat=1", true);
+req.send();
+}, 10000);
+</script>
+</body>
+</html>

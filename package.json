@@ -1,0 +1,37 @@
+{
+  "name": "1stream",
+  "version": "1.0.0",
+  "description": "1Stream to rule them all",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "sonos",
+    "music",
+    "service"
+  ],
+  "author": "Pedro Paixao",
+  "license": "MIT",
+  "dependencies": {
+    "bluebird": "^3.4.0",
+    "express": "^4.13.4",
+    "icy": "^2.1.0",
+    "ip": "^1.1.3",
+    "l10n": "^0.2.4",
+    "l10n-translator": "^1.1.0",
+    "mocha": "^2.4.5",
+    "morgan": "^1.7.0",
+    "nicercast": "^0.1.0",
+    "soap": "^0.15.0",
+    "sqlite3": "^3.1.4",
+    "streamqueue": "^1.1.1",
+    "throttle": "^1.0.3",
+    "uuid": "^2.0.2",
+    "winston": "^2.2.0",
+    "winston-annotate": "^0.1.0",
+    "youtube-api": "^2.0.1",
+    "youtube-dl": "^1.11.1",
+    "youtube-node": "^1.3.0"
+  }
+}
